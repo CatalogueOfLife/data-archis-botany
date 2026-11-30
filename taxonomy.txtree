@@ -75,7 +75,7 @@ Plantae [kingdom]
       Axyris [genus] {VERN=deu:Amarantmelde,nld:Hoornmelde,eng:Russian Pigweed}
         Axyris amaranthoides [species] {VERN=deu:Amarantmelde,nld:Hoornmelde,eng:Russian Pigweed}
       Bassia All. [genus] {VERN=nld:Studentenkruid}
-        =Kochia [unranked]
+        =Kochia [genus]
         Bassia hirsuta [species] {VERN=eng:Hairy Seablite,fra:Kochia hérisée,deu:Rauhhaarige Dornmelde,nld:Ruig zoutkruid}
         Bassia scoparia [species] {VERN=deu:Besen-Radmelde,nld:Studentenkruid}
       Beta [genus] {VERN=eng:Beet,fra:Betterave,nld:Biet,deu:Rübe}
@@ -253,7 +253,7 @@ Plantae [kingdom]
         Torilis japonica [species] {VERN=deu:Gemeine Borstendolde,nld:Heggendoornzaad,fra:Torilis anthrisque,eng:Upright Hedge-parsley}
         Torilis nodosa [species] {VERN=nld:Knopig doornzaad,eng:Knotted Hedge-parsley,deu:Knäuelkerbel,fra:Torilis noueuse}
     Apocynaceae [family] {VERN=nld:Zijdeplantfamilie}
-      =Asclepiadaceae [unranked]
+      =Asclepiadaceae [family]
       Asclepias [genus]
         Asclepias syriaca [species] {VERN=nld:Zijdeplant}
       Vinca [genus] {VERN=deu:Immergrün,nld:Maagdenpalm,eng:Periwinkle,fra:Pervenche}
@@ -749,7 +749,7 @@ Plantae [kingdom]
         Symphytum officinale [species] {VERN=deu:Beinwell,eng:Common Comfrey,fra:Consoude officinale,nld:Gewone smeerwortel}
         Symphytum × uplandicum [species] {VERN=nld:Bastaardsmeerwortel,eng:Russian Comfrey}
     Brassicaceae [family] {VERN=eng:Cress Family,nld:Koolfamilie}
-      =Cruciferae [unranked]
+      =Cruciferae [family]
       Alliaria Heist. ex Fabr. [genus] {VERN=fra:Alliaire,eng:Garlic Mustard,deu:Lauchkraut,nld:Look-zonder-look}
         Alliaria petiolata [species] {VERN=fra:Alliaire,eng:Garlic Mustard / Hedge Garlic,deu:Knoblauchhederich,nld:Look-zonder-look}
       Alyssum [genus] {VERN=fra:Alysson,nld:Schildzaad,eng:Small Alison,deu:Steinkraut}
@@ -1139,7 +1139,7 @@ Plantae [kingdom]
           =Vaccaria pyramidata [species]
     Celastraceae [family] {VERN=nld:Kardinaalsmutsfamilie}
       Euonymus [genus] {VERN=fra:Fusain 'Europe,nld:Kardinaalsmuts,deu:Pfaffenhütchen,eng:Spindle}
-        =Evonymus [unranked]
+        =Evonymus [genus]
         Euonymus europaeus [species] {VERN=fra:Fusain 'Europe,deu:Pfaffenhütchen,eng:Spindle,nld:Wilde kardinaalsmuts}
           =Evonymus europaeus [species]
     Ceratophyllaceae [family] {VERN=nld:Hoornbladfamilie}
@@ -1772,7 +1772,7 @@ Plantae [kingdom]
       Phacelia [genus] {VERN=nld:Phacelia,eng:Phacelia,deu:Büschelschön,fra:Phacélie}
         Phacelia tanacetifolia [species] {VERN=nld:Phacelia,eng:Phacelia,deu:Büschelblume,fra:Phacélie à feuilles de tanaise}
     Hypericaceae [family] {VERN=nld:Hertshooifamilie}
-      =Guttiferae [unranked]
+      =Guttiferae [family]
       Hypericum [genus] {VERN=nld:Hertshooi,deu:Johanniskraut,fra:Millepertuis,eng:St John's-wort}
         Hypericum canadense [species] {VERN=nld:Canadees hertshooi,eng:Irish St John's-wort,deu:Kanadisches Johanniskraut,fra:Millepertuis}
         Hypericum elodes [species] {VERN=eng:Marsh St John's-wort,fra:Millepertuis des marais,nld:Moerashertshooi,deu:Sumpf-Hartheu}
@@ -2328,7 +2328,7 @@ Plantae [kingdom]
           =Platanthera bifolia chlorantha [infraspecific_name]
         Platanthera montana [species] {VERN=nld:Bergnachtorchis,deu:Grünliche Waldhyazinthe}
       Pseudorchis [genus] {VERN=nld:Witte muggenorchis,eng:Small-white Orchis,deu:Weisszunge,fra:Orchis blanchâtre}
-        =Leucorchis E.Mey. [unranked]
+        =Leucorchis E.Mey. [genus]
         Pseudorchis albida [species] {VERN=nld:Witte muggenorchis}
           =Leucorchis albida [species]
       Spiranthes [genus] {VERN=deu:Drehwurz,eng:Lady's-tresses,nld:Schroeforchis,fra:Spiranthe}
@@ -2556,7 +2556,7 @@ Plantae [kingdom]
       Catabrosa [genus] {VERN=fra:Catabrose,deu:Quellgras,nld:Watergras,eng:Whorl Grass}
         Catabrosa aquatica [species] {VERN=fra:Catabrose aquatique,deu:Quellgras,eng:Water Whorl-grass,nld:Watergras}
       Catapodium [genus] {VERN=nld:Hardgras}
-        =Desmazeria [unranked]
+        =Desmazeria [genus]
         Catapodium marinum [species] {VERN=fra:Catapode maritime,nld:Laksteeltje,eng:Sea Fern-grass,deu:See-Steifgras}
           =Desmazeria marina [species]
         Catapodium rigidum [species] {VERN=fra:Catapode rigide,eng:Fern-grass,deu:Gemeines Steifgras,nld:Stijf hardgras}
@@ -2577,7 +2577,7 @@ Plantae [kingdom]
       Dactylis [genus] {VERN=eng:Cock's-foot,fra:Dactyle,deu:Knäuelgras,nld:Kropaar}
         Dactylis glomerata [species] {VERN=eng:Cock's-foot,fra:Dactyle,deu:Knaulgras,nld:Kropaar}
       Danthonia [genus] {VERN=deu:Dreizahn,eng:Heath Grass,fra:Sieglingie décombante,nld:Tandjesgras}
-        =Sieglingia [unranked]
+        =Sieglingia [genus]
         Danthonia decumbens [species] {VERN=deu:Dreizahn,eng:Heath Grass,fra:Sieglingie décombante,nld:Tandjesgras}
           =Sieglingia decumbens [species]
       Deschampsia [genus] {VERN=fra:Canche,eng:Hair-grass,deu:Schmiele,nld:Smele}
@@ -2647,7 +2647,7 @@ Plantae [kingdom]
         Helictotrichon pubescens [species] {VERN=fra:Avoine pubescente,eng:Downy Oat-grass,deu:Flaumhafer,nld:Zachte haver}
           =Avenula pubescens [species]
       Hierochloë [genus] {VERN=nld:Veenreukgras}
-        =Hierochloe [unranked]
+        =Hierochloe [genus]
         Hierochloë odorata [species] {VERN=deu:Duftendes Mariengras,nld:Veenreukgras}
           =Hierochloe odorata [species]
       Holcus [genus] {VERN=deu:Honiggras,fra:Houlque,eng:Soft-grass,nld:Witbol}
@@ -2812,7 +2812,7 @@ Plantae [kingdom]
         Fagopyrum esculentum [species] {VERN=nld:Boekweit,eng:Buckwheat,deu:Echter Buchweizen,fra:Sarrasin}
         Fagopyrum tataricum [species] {VERN=nld:Franse boekweit,eng:Green Buckwheat,fra:Sarrasin de Tartarie,deu:Tatarischer Buchweizen}
       Fallopia Adans. [genus] {VERN=nld:Heggenduizendknoop,eng:Knotgrass,fra:Renouée,deu:Windenknöterich}
-        =Bilderdykia [unranked]
+        =Bilderdykia [genus]
         Fallopia convolvulus [species] {VERN=eng:Black Bindweed,fra:Renouée faux-liseron,deu:Winden-Knöterich,nld:Zwaluwtong}
           =Polygonum convolvulus [species]
           =Bilderdykia convolvulus (L.) Dumort. [species]
@@ -2837,9 +2837,9 @@ Plantae [kingdom]
           Persicaria lapathifolia subsp. pallidum [subspecies] {VERN=nld:Beklierde duizendknoop subsp. pallidum}
             =Polygonum lapathifolium subsp. pallidum [subspecies]
         Persicaria maculosa [species] {VERN=nld:Perzikkruid,eng:Persicaria / Red Shank,deu:Pfirsichkn"terich,fra:Renouée persicaire}
-          =Polygonum persicaria [unranked]
+          =Polygonum persicaria [species]
         Persicaria minor [species] {VERN=nld:Kleine duizendknoop,eng:Small Water-pepper,deu:Kleiner Kn"terich,fra:Petite renouée}
-          =Polygonum minus Huds. [unranked]
+          =Polygonum minus Huds. [species]
         Persicaria mitis [species] {VERN=nld:Zachte duizendknoop,eng:Tasteless Water-pepper,deu:Milder Kn"terich,fra:Renouée douce}
           =Polygonum mitis Gilib. [species]
         Persicaria pensylvanica [species] {VERN=nld:Amerikaans perzikkruid}
@@ -3331,7 +3331,7 @@ Plantae [kingdom]
           =Salix × sericans Tausch ex A.Kern. [species]
         Salix 'Sekka' [cultivar] {CODE=CULTIVARS VERN=nld:Bandwilg}
     Salviniaceae [family] {VERN=nld:Vlotvarenfamilie}
-      =Azollaceae [unranked]
+      =Azollaceae [family]
       Azolla [genus] {VERN=deu:Algenfarn,fra:Azolla,nld:Kroosvaren,eng:Water fern}
         Azolla cristata [species] {VERN=deu:Carolina-Algenfarn,nld:Kleine kroosvaren}
           =Azolla mexicana [species]
@@ -3379,7 +3379,7 @@ Plantae [kingdom]
       Buddleja [genus] {VERN=eng:Buddleja,fra:Buddléa,deu:Fliederspeer,nld:Vlinderstruik}
         Buddleja davidii [species] {VERN=fra:Buddléa,eng:Butterfly-bush,deu:Sommerflieder,nld:Vlinderstruik}
       Chaenorhinum [genus] {VERN=nld:Kleine leeuwebek,deu:Kleines Leinkraut,fra:Petite linaire,eng:Small Toadflax}
-        =Chaenorrhinum [unranked]
+        =Chaenorrhinum [genus]
         Chaenorhinum minus [species] {VERN=nld:Kleine leeuwebek,deu:Kleines Leinkraut,fra:Petite linaire,eng:Small Toadflax}
           =Linaria minor [species]
         Chaenorhinum origanifolium [species] {VERN=nld:Marjoleinbekje}
