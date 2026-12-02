@@ -2795,7 +2795,6 @@ Plantae [kingdom]
       × Calammophila [genus] {VERN=deu:Baltischer Strandhafer,eng:Hybrid Marram,nld:Noordse helm,fra:Oyat hybride}
       × Festulolium [genus] {VERN=eng:Fescue x Raigrass,fra:Fétuque x Ray-grass,deu:Schwingel x Lolch,nld:Zwenkgras x Raaigras}
       × Festulpia [genus] {VERN=fra:Fétuque x Vulpie,eng:Hybrid Festulpia,deu:Schwingel x Federschwingel,nld:Zwenkgras x Langbaardgras}
-        =Ranunculus ficaria bulbilifer [subspecies]
       × Triticosecale [genus] {VERN=fra:Froment x Seigle,nld:Rogge x Tarwe,deu:Weizen x Roggen,eng:Wheat x Rye}
     Polemoniaceae [family] {VERN=nld:Jakobsladderfamilie}
       Polemonium [genus] {VERN=nld:Jakobsladder,eng:Jacob's Ladder,deu:Himmelsreiter,fra:Polémoine}
@@ -3016,9 +3015,11 @@ Plantae [kingdom]
       Ficaria [genus]
         Ficaria verna [species] {VERN=deu:Scharbockskraut,nld:Speenkruid,eng:lesser celandine}
           =Ranunculus ficaria [species]
+          Ficaria verna subsp. bulfilifer [subspecies]
+            =Ranunculus ficaria subsp. bulbilifer [subspecies]
           Ficaria verna subsp. grandiflora [subspecies] {VERN=nld:Vreemd speenkruid}
           Ficaria verna subsp. verna [subspecies] {VERN=nld:Gewoon speenkruid}
-            =Ranunculus ficaria ficaria [subspecies]
+            =Ranunculus ficaria subsp. ficaria [subspecies]
       Helleborus L. [genus] {VERN=eng:Hellebore,fra:Hellébore,nld:Nieskruid,deu:Nieswurz}
         Helleborus foetidus [species] {VERN=fra:Hellébore fétide,nld:Stinkend nieskruid,deu:Stinkende Nieswurz,eng:Stinking Hellebore}
         Helleborus viridis [species] {VERN=deu:Grüne Nieswurz,nld:Wrangwortel}
@@ -3034,34 +3035,37 @@ Plantae [kingdom]
       Ranunculus [genus] {VERN=nld:Boterbloem,eng:Buttercup,deu:Hahnenfuss,fra:Renoncule}
         Ranunculus (Batrachium) [subgenus] {VERN=nld:Waterranonkel}
           =Batrachium [unranked]
-      Ranunculus (Ranunculus) [subgenus] {VERN=nld:Boterbloem subg. Boterbloem}
-      Ranunculus sect. Flammula [section_botany] {VERN=nld:Egelboterbloem-sectie}
-        Ranunculus acris [species] {VERN=eng:Meadow Buttercup,fra:Renoncule âcre,deu:Scharfer Hahnenfuß,nld:Scherpe boterbloem}
-        Ranunculus aquatilis [species] {VERN=eng:Common Water-crowfoot,nld:Fijne waterranonkel,deu:Gemeiner Wasserhahnenfuß,fra:Renoncule aquatique}
-          Ranunculus aquatilis var. aquatilis [variety] {VERN=nld:Middelste waterranonkel}
-          Ranunculus aquatilis var. diffusus [variety] {VERN=nld:Kleine waterranonkel}
-        Ranunculus arvensis [species] {VERN=deu:Acker-Hahnenfuß,nld:Akkerboterbloem,eng:Corn Buttercup,fra:Renoncule des champs}
-        Ranunculus auricomus [species] {VERN=deu:Gold-Hahnenfuß,eng:Goldilocks,nld:Gulden boterbloem,fra:Renoncule tête d'or}
-        Ranunculus baudotii [species] {VERN=deu:Baudots Wasserhahnenfuß,eng:Brackish Water-crowfoot,fra:Renoncule de Baudot,nld:Zilte waterranonkel}
-        Ranunculus bulbosus [species] {VERN=eng:Bulbous Buttercup,nld:Knolboterbloem,deu:Knolliger Hahnenfuß,fra:Renoncule bulbeuse}
-        Ranunculus circinatus [species] {VERN=fra:Renoncule divariquée,deu:Starrer Wasserhahnenfuß,nld:Stijve waterranonkel,eng:Water-crowfoot}
-        Ranunculus flammula [species] {VERN=nld:Egelboterbloem,deu:Kleiner Sumpf-Hahnenfuß,eng:Lesser Spearwort,fra:Renoncule flammette}
-        Ranunculus fluitans [species] {VERN=deu:Flutender Wasser-Hahnenfuß,fra:Renoncule flottante,eng:River Water-crowfoot,nld:Vlottende waterranonkel}
-        Ranunculus hederaceus [species] {VERN=deu:Efeu-Wasser-Hahnenfuß,eng:Ivy-leaved Crowfoot,nld:Klimopwaterranonkel,fra:Renoncule à feuilles de lierre}
-        Ranunculus hyperboreus [species] {VERN=nld:Arctische boterbloem,eng:arctic crowfoot}
-        Ranunculus lingua [species] {VERN=fra:Grande douve,eng:Greater Spearwort,deu:Grosser Sumpf-Hahnenfuß,nld:Grote boterbloem}
-        Ranunculus ololeucos [species] {VERN=deu:Reinweißer Wasserhahnenfuß,fra:Renoncule toute blanche,eng:White-flowered Buttercup,nld:Witte waterranonkel}
-        Ranunculus peltatus [species] {VERN=nld:Grote waterranonkel,eng:Pond Water-crowfoot,fra:Renoncule peltée,deu:Schild-Wasserhahnenfuss}
-          =Ranunculus aquatilis peltatus [subspecies]
-          Ranunculus peltatus var. heterophyllus [variety] {VERN=nld:Penseelbladige waterranonkel}
-          Ranunculus peltatus var. peltatus [variety] {VERN=nld:Grote waterranonkel}
-        Ranunculus polyanthemos [species] {VERN=nld:Bosboterbloem,fra:Renoncule à segments foliaires étroits,deu:Wald-Hahnenfuss,eng:Wood Buttercup}
-          Ranunculus polyanthemos subsp. nemorosus [subspecies] {VERN=nld:Bosboterbloem}
-          Ranunculus polyanthemos subsp. polyanthemoides [subspecies] {VERN=nld:Kalkboterbloem}
-        Ranunculus repens [species] {VERN=eng:Creeping Buttercup,deu:Kriechender Hahnenfuss,nld:Kruipende boterbloem,fra:Renoncule rampante}
-        Ranunculus sardous [species] {VERN=nld:Behaarde boterbloem,eng:Hairy Buttercup,fra:Renoncule sardonie,deu:Sardischer Hahnenfuss}
-        Ranunculus sceleratus [species] {VERN=nld:Blaartrekkende boterbloem,eng:Celery-leaved Crowfoot,deu:Gift-Hahnenfuss,fra:Renoncule scélérate}
-        Ranunculus tripartitus [species] {VERN=deu:Dreiteiliger Wasserhahnenfuß,nld:Driedelige waterranonkel,fra:Renoncule tripartite,eng:Three-lobed Crowfoot}
+          Ranunculus aquatilis [species] {VERN=eng:Common Water-crowfoot,nld:Fijne waterranonkel,deu:Gemeiner Wasserhahnenfuß,fra:Renoncule aquatique}
+            Ranunculus aquatilis var. aquatilis [variety] {VERN=nld:Middelste waterranonkel}
+            Ranunculus aquatilis var. diffusus [variety] {VERN=nld:Kleine waterranonkel}
+          Ranunculus baudotii [species] {VERN=deu:Baudots Wasserhahnenfuß,eng:Brackish Water-crowfoot,fra:Renoncule de Baudot,nld:Zilte waterranonkel}
+          Ranunculus circinatus [species] {VERN=fra:Renoncule divariquée,deu:Starrer Wasserhahnenfuß,nld:Stijve waterranonkel,eng:Water-crowfoot}
+          Ranunculus fluitans [species] {VERN=deu:Flutender Wasser-Hahnenfuß,fra:Renoncule flottante,eng:River Water-crowfoot,nld:Vlottende waterranonkel}
+          Ranunculus hederaceus [species] {VERN=deu:Efeu-Wasser-Hahnenfuß,eng:Ivy-leaved Crowfoot,nld:Klimopwaterranonkel,fra:Renoncule à feuilles de lierre}
+          Ranunculus ololeucos [species] {VERN=deu:Reinweißer Wasserhahnenfuß,fra:Renoncule toute blanche,eng:White-flowered Buttercup,nld:Witte waterranonkel}
+          Ranunculus peltatus [species] {VERN=nld:Grote waterranonkel,eng:Pond Water-crowfoot,fra:Renoncule peltée,deu:Schild-Wasserhahnenfuss}
+            =Ranunculus aquatilis subsp. peltatus [subspecies]
+            Ranunculus peltatus var. heterophyllus [variety] {VERN=nld:Penseelbladige waterranonkel}
+            Ranunculus peltatus var. peltatus [variety] {VERN=nld:Grote waterranonkel}
+          Ranunculus tripartitus [species] {VERN=deu:Dreiteiliger Wasserhahnenfuß,nld:Driedelige waterranonkel,fra:Renoncule tripartite,eng:Three-lobed Crowfoot}
+        Ranunculus (Ranunculus) [subgenus] {VERN=nld:Boterbloem subg. Boterbloem}
+          Ranunculus sect. Echinella [section_botany]
+            Ranunculus arvensis [species] {VERN=deu:Acker-Hahnenfuß,nld:Akkerboterbloem,eng:Corn Buttercup,fra:Renoncule des champs}
+            Ranunculus sardous [species] {VERN=nld:Behaarde boterbloem,eng:Hairy Buttercup,fra:Renoncule sardonie,deu:Sardischer Hahnenfuss}
+          Ranunculus sect. Flammula [section_botany] {VERN=nld:Egelboterbloem-sectie}
+            Ranunculus flammula [species] {VERN=nld:Egelboterbloem,deu:Kleiner Sumpf-Hahnenfuß,eng:Lesser Spearwort,fra:Renoncule flammette}
+            Ranunculus lingua [species] {VERN=fra:Grande douve,eng:Greater Spearwort,deu:Grosser Sumpf-Hahnenfuß,nld:Grote boterbloem}
+          Ranunculus sect. Hecatonia [section_botany]
+            Ranunculus hyperboreus [species] {VERN=nld:Arctische boterbloem,eng:arctic crowfoot}
+            Ranunculus sceleratus [species] {VERN=nld:Blaartrekkende boterbloem,eng:Celery-leaved Crowfoot,deu:Gift-Hahnenfuss,fra:Renoncule scélérate}
+          Ranunculus sect. Ranunculus [section_botany]
+            Ranunculus acris [species] {VERN=eng:Meadow Buttercup,fra:Renoncule âcre,deu:Scharfer Hahnenfuß,nld:Scherpe boterbloem}
+            Ranunculus auricomus [species] {VERN=deu:Gold-Hahnenfuß,eng:Goldilocks,nld:Gulden boterbloem,fra:Renoncule tête d'or}
+            Ranunculus bulbosus [species] {VERN=eng:Bulbous Buttercup,nld:Knolboterbloem,deu:Knolliger Hahnenfuß,fra:Renoncule bulbeuse}
+            Ranunculus polyanthemos [species] {VERN=nld:Bosboterbloem,fra:Renoncule à segments foliaires étroits,deu:Wald-Hahnenfuss,eng:Wood Buttercup}
+              Ranunculus polyanthemos subsp. nemorosus [subspecies] {VERN=nld:Bosboterbloem}
+              Ranunculus polyanthemos subsp. polyanthemoides [subspecies] {VERN=nld:Kalkboterbloem}
+            Ranunculus repens [species] {VERN=eng:Creeping Buttercup,deu:Kriechender Hahnenfuss,nld:Kruipende boterbloem,fra:Renoncule rampante}
       Thalictrum [genus] {VERN=eng:Meadow Rue,fra:Pigamon,nld:Ruit,deu:Wiesenraute}
         Thalictrum aquilegiifolia [species] {VERN=nld:Akeleiruit,deu:Amstelraute}
         Thalictrum flavum [species] {VERN=eng:Common Meadow-rue,deu:Gelbe Wiesenraute,fra:Pigamon jaune,nld:Poelruit}
