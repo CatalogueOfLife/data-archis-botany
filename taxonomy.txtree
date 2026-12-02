@@ -564,9 +564,9 @@ Plantae [kingdom]
         Pilosella x brachiata [species] {VERN=nld:Bastaardhavikskruid}
           =Hieracium × brachiatum [species]
         Pilosella x flagellare [species] {VERN=nld:Weidehavikskruid x Muizenoor}
-          Hieracium × flagellare [species]
+          =Hieracium × flagellare [species]
         Pilosella x schultesii [species] {VERN=nld:Spitshavikskruid x Muizenoor}
-          Hieracium × schultesii [species]
+          =Hieracium × schultesii [species]
       Pulicaria [genus] {VERN=eng:Fleabane,deu:Flohkraut,fra:Pulicaire,nld:Vlooienkruid}
         Pulicaria dysenterica [species] {VERN=eng:Common Fleabane,nld:Heelblaadjes,fra:Pulicaire dysentérique,deu:Ruhrwurz}
         Pulicaria vulgaris [species] {VERN=deu:Grosses Flohkraut,nld:Klein vlooienkruid}
