@@ -1317,7 +1317,7 @@ Plantae [kingdom]
           Carex ligerica [species] {VERN=nld:Rivierduinzegge}
           Carex remota [species] {VERN=nld:IJle zegge,fra:Laîche espacée,deu:Lockerährige Segge,eng:Remote Sedge}
           Carex vulpinoidea [species] {VERN=eng:American Fox-sedge,fra:Faux-laîche des renards,deu:Fuchsähnlige Segge,nld:Ribbelzegge}
-          Carex sect. Ammoglochin [ection_botany]
+          Carex sect. Ammoglochin [section_botany]
             Carex arenaria [species] {VERN=fra:Laîche des sables,eng:Sand Sedge,deu:Sand-Segge,nld:Zandzegge}
             Carex brizoides [species] {VERN=fra:Laîche brize,eng:Quaking-grass Sedge,nld:Trilgraszegge,deu:Wald-Seegras}
             Carex disticha [species] {VERN=eng:Brown Sedge,fra:Laîche distique,nld:Tweerijige zegge,deu:Zweizeilige Segge}
