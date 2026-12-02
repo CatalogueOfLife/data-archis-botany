@@ -683,6 +683,9 @@ Plantae [kingdom]
           =Xanthium riparium [species]
           Xanthium strumarium var. albinum [variety] {VERN=nld:Late stekelnoot var. albidum}
           Xanthium strumarium var. riparium [variety] {VERN=nld:Late stekelnoot var. riparium}
+    Athyriaceae [family] {VERN=nld:Wijfjesvarenfamilie}
+      Athyrium [genus]
+        Athyrium filix-femina [species] {VERN=fra:Fougère femelle,deu:Frauenfarn,eng:Lady-fern,nld:Wijfjesvaren}
     Balsaminaceae [family] {VERN=nld:Balsemienfamilie}
       Impatiens [genus] {VERN=fra:Balsamine,deu:Springkraut,nld:Springzaad,eng:Touch-me-not / Balsam}
         Impatiens balfourii [species] {VERN=nld:Tweekleurig springzaad}
@@ -1424,6 +1427,17 @@ Plantae [kingdom]
             =Scirpus cespitosus subsp. cespitosus [subspecies]
           Trichophorum cespitosum subsp. germanicum [subspecies] {VERN=nld:Veenbies subsp. germanicum}
             =Scirpus cespitosus subsp. germanicus [subspecies]
+    Cystopteridaceae (Payer) Shmakov [family]
+      Cystopteris [genus]
+        Cystopteris fragilis [species] {VERN=nld:Blaasvaren,eng:Brittle Bladder Fern,fra:Cystoptéris,deu:Zerbrechlicher Blasenfarn}
+          =Cystopteris filix-fragilis (L.) Borbás [species]
+      Gymnocarpium [genus]
+        Gymnocarpium dryopteris [species] {VERN=deu:Eichenfarn,nld:Gebogen driehoeksvaren,eng:Oak Fern,fra:Polypode du chêne}
+          =Thelypteris dryopteris [species]
+        Gymnocarpium robertianum [species] {VERN=eng:Limestone Fern,fra:Polypode du calcaire,nld:Rechte driehoeksvaren,deu:Ruprechtsfarn}
+          =Thelypteris robertiana [species]
+      Onoclea [genus] {VERN=nld:Bolletjesvaren,eng:Sensitive Fern,deu:Perlfarn,fra:Onoclée}
+        Onoclea sensibilis [species] {VERN=nld:Bolletjesvaren,eng:Sensitive Fern,deu:Perlfarn,fra:Onoclée}
     Dennstaedtiaceae [family] {VERN=nld:Adelaarsvarenfamilie}
       =Hypolepidaceae [family]
       Pteridium Scop. [genus] {VERN=nld:Adelaarsvaren,deu:Adlerfarn,eng:Bracken,fra:Fougère-aigle}
@@ -3617,20 +3631,6 @@ Plantae [kingdom]
       Vitis [genus] {VERN=eng:Grape,fra:Vigne,deu:Weinstock,nld:Wijnstok}
         Vitis sylvestris [species] {VERN=nld:Wilde druif}
         Vitis vinifera [species] {VERN=nld:Druif,deu:Europäische Weinrebe,eng:Grape-vine,fra:Vigne}
-    Athyriaceae [family] {VERN=nld:Wijfjesvarenfamilie}
-      Athyrium [genus]
-        Athyrium filix-femina [species] {VERN=fra:Fougère femelle,deu:Frauenfarn,eng:Lady-fern,nld:Wijfjesvaren}
-    Cystopteridaceae (Payer) Shmakov [family]
-      Cystopteris [genus]
-        Cystopteris fragilis [species] {VERN=nld:Blaasvaren,eng:Brittle Bladder Fern,fra:Cystoptéris,deu:Zerbrechlicher Blasenfarn}
-          =Cystopteris filix-fragilis (L.) Borbás [species]
-      Gymnocarpium [genus]
-        Gymnocarpium dryopteris [species] {VERN=deu:Eichenfarn,nld:Gebogen driehoeksvaren,eng:Oak Fern,fra:Polypode du chêne}
-          =Thelypteris dryopteris [species]
-        Gymnocarpium robertianum [species] {VERN=eng:Limestone Fern,fra:Polypode du calcaire,nld:Rechte driehoeksvaren,deu:Ruprechtsfarn}
-          =Thelypteris robertiana [species]
-      Onoclea [genus] {VERN=nld:Bolletjesvaren,eng:Sensitive Fern,deu:Perlfarn,fra:Onoclée}
-        Onoclea sensibilis [species] {VERN=nld:Bolletjesvaren,eng:Sensitive Fern,deu:Perlfarn,fra:Onoclée}
     Zingiberaceae [family] {VERN=nld:Gemberfamilie}
       Aframomum [genus] {VERN=nld:Paradijskorrel}
         Aframomum melegueta [species] {VERN=nld:Paradijskorrel}
