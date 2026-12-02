@@ -1338,15 +1338,15 @@ Plantae [kingdom]
           Carex echinata [species] {VERN=deu:Igelsegge,fra:Laîche étoilée,eng:Star Sedge,nld:Sterzegge}
           Carex elongata [species] {VERN=eng:Elongated Sedge,nld:Elzenzegge,deu:Langährige Segge,fra:Laîche allongée}
           Carex leporina L. [species] {VERN=deu:Hasenpfotensegge,nld:Hazenzegge,fra:Laîche des lièvres,eng:Oval Sedge}
-            =Carex ovalis Gooden. [species] 
-          Carex ligerica [species] {VERN=nld:Rivierduinzegge}
+            =Carex ovalis Gooden. [species]
           Carex remota [species] {VERN=nld:IJle zegge,fra:Laîche espacée,deu:Lockerährige Segge,eng:Remote Sedge}
           Carex vulpinoidea [species] {VERN=eng:American Fox-sedge,fra:Faux-laîche des renards,deu:Fuchsähnlige Segge,nld:Ribbelzegge}
           Carex sect. Ammoglochin [section_botany]
             Carex arenaria [species] {VERN=fra:Laîche des sables,eng:Sand Sedge,deu:Sand-Segge,nld:Zandzegge}
             Carex brizoides [species] {VERN=fra:Laîche brize,eng:Quaking-grass Sedge,nld:Trilgraszegge,deu:Wald-Seegras}
+            Carex colchica [species] {VERN=nld:Rivierduinzegge}
+              =Carex ligerica [species] {VERN=nld:Kustzegge}
             Carex disticha [species] {VERN=eng:Brown Sedge,fra:Laîche distique,nld:Tweerijige zegge,deu:Zweizeilige Segge}
-            Carex ligerica [species] {VERN=nld:Kustzegge}
             Carex praecox Schreb. [species] {VERN=eng:Early Sedge,deu:Frühzeitige Segge,fra:Laîche précoce,nld:Vroege zegge}
           Carex sect. Heleoglochin [section_botany] {VERN=nld:Pluimzeggesectie}
             =Carex sect. Paniculatae [section_botany]
@@ -2775,8 +2775,6 @@ Plantae [kingdom]
         Stipa pennata [species] {VERN=nld:Vedergras}
       Trisetum [genus] {VERN=fra:Avoine dorée,deu:Goldhafer,nld:Goudhaver,eng:Yellow Oat}
         Trisetum flavescens [species] {VERN=fra:Avoine dorée,deu:Goldhafer,nld:Goudhaver,eng:Yellow Oat-grass}
-      Triticosecale [genus]
-        × Triticosecale rimpaui [species] {VERN=fra:Froment x Seigle,nld:Rogge x Tarwe,deu:Weizen x Roggen,eng:Wheat x Rye}
       Triticum [genus] {VERN=fra:Blé,nld:Tarwe,deu:Weizen,eng:Wheat}
         Triticum aestivum [species] {VERN=eng:Bread Wheat,nld:Broodtarwe,fra:Froment,deu:Weizen}
           Triticum aestivum subsp. compactum [subspecies] {VERN=nld:Compacte tarwe}
@@ -2797,6 +2795,7 @@ Plantae [kingdom]
       × Festulolium [genus] {VERN=eng:Fescue x Raigrass,fra:Fétuque x Ray-grass,deu:Schwingel x Lolch,nld:Zwenkgras x Raaigras}
       × Festulpia [genus] {VERN=fra:Fétuque x Vulpie,eng:Hybrid Festulpia,deu:Schwingel x Federschwingel,nld:Zwenkgras x Langbaardgras}
       × Triticosecale [genus] {VERN=fra:Froment x Seigle,nld:Rogge x Tarwe,deu:Weizen x Roggen,eng:Wheat x Rye}
+        × Triticosecale rimpaui [species] {VERN=fra:Froment x Seigle,nld:Rogge x Tarwe,deu:Weizen x Roggen,eng:Wheat x Rye}
     Polemoniaceae [family] {VERN=nld:Jakobsladderfamilie}
       Polemonium [genus] {VERN=nld:Jakobsladder,eng:Jacob's Ladder,deu:Himmelsreiter,fra:Polémoine}
         Polemonium caeruleum [species] {VERN=nld:Jakobsladder,eng:Jacob's Ladder,deu:Sperrkraut,fra:Polémoine}
