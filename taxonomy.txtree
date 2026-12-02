@@ -3366,7 +3366,7 @@ Plantae [kingdom]
         Parnassia palustris [species] {VERN=nld:Parnassia,eng:Grass-of-Parnassus,deu:Studentenröschen,fra:Parnas}
       Saxifraga [genus] {VERN=eng:Saxifrage,fra:Saxifrage,nld:Steenbreek,deu:Steinbrech}
         Saxifraga granulata [species] {VERN=nld:Knolsteenbreek,deu:Knöllchen-Steinbrech,eng:Meadow Saxifrage,fra:Saxifrage granulé}
-          Saxifraga granulata cv. [cultivar] {CODE=CULTIVARS VERN=nld:Haarlems klokkenspel}
+          Saxifraga granulata cv. plena [cultivar] {CODE=CULTIVARS VERN=nld:Haarlems klokkenspel}
         Saxifraga hirculus [species] {VERN=nld:Bokjessteenbreek,deu:Goldblumiger Steinbrech,eng:Marsh Saxifrage,fra:Saxifrage à fleurs jaunes}
         Saxifraga tridactylites [species] {VERN=deu:Dreifingriger Steinbrech,nld:Kandelaartje,eng:Rue-leaved Saxifrage,fra:Saxifrage tridactyle}
       Tellima [genus]
