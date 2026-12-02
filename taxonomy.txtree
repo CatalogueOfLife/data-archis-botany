@@ -1153,7 +1153,6 @@ Plantae [kingdom]
         Stellaria graminea [species] {VERN=deu:Grasblättrige Sternmiere,nld:Grasmuur,eng:Lesser Stitchwort,fra:Stellaire graminée}
         Stellaria holostea [species] {VERN=eng:Greater Stitchwort,deu:Grossblumige Miere,nld:Grote muur,fra:Stellaire holostée}
         Stellaria media [species] {VERN=eng:Chickweed,fra:Mouron des oiseaux,deu:Vogelmiere,nld:Vogelmuur}
-          =Stellaria media pallida &S.neglecta [infraspecific_name]
         Stellaria neglecta [species] {VERN=eng:Greater Chickweed,nld:Heggenvogelmuur,fra:Stellaire négligée,deu:Übersehene Miere}
           =Stellaria media neglecta [subspecies]
         Stellaria nemorum [species] {VERN=nld:Bosmuur,deu:Hain-Sternmiere,fra:Stellaire des bois,eng:Wood Stitchwort}
@@ -2633,10 +2632,6 @@ Plantae [kingdom]
         Festuca rubra x Vulpia myuros [species] {VERN=nld:Baardzwenkgras,fra:Fétuque rouge x Vulpie queue de rat,eng:Red Fescue x Rat's-tail Fescue,deu:Rotschwingel x Maüsefederschwingel}
         Festuca rubra [species] {VERN=deu:Artengruppe des Rot-Schwingels,nld:Rood zwenkgras s.s.,eng:red fescue}
           Festuca rubra subsp. commutata [subspecies] {VERN=nld:Rood zwenkgras}
-      Festulolium [genus]
-        × Festulolium braunii [species] {VERN=nld:Beemdlangbloem x Italiaans raaigras,fra:Fétuque des prés x Ray-grass d'Italie,eng:Meadow Fescue x Italian Rye-grass,deu:Wiesenschwingel x Italienisches Raigras}
-        × Festulolium loliaceum [species] {VERN=fra:Fétuque des prés x Ray-grass commun,eng:Hybrid Fescue,nld:Trosraaigras,deu:Wiesenschwingel x Englisches Raigras}
-          =Festulolium loliacea (x-) [species]
       Glyceria R.Br. [genus] {VERN=fra:Glycérie,eng:Sweet-grass/Flote-grass/Reedgrass,deu:Süssgras,nld:Vlotgras}
         Glyceria declinata [species] {VERN=nld:Getand vlotgras,fra:Glycérie dentée,eng:Small Sweet-grass}
           =Glyceria notata declinata [subspecies]
@@ -2691,6 +2686,9 @@ Plantae [kingdom]
         Lolium perenne [species] {VERN=nld:Engels raaigras,deu:Englisches Raygras,eng:Perennial Rye-grass,fra:Ray-grass commun}
         Lolium remotum [species] {VERN=deu:Flachslolch,eng:Flax Darnel,fra:Ivraie du lin,nld:Vlasdolik}
         Lolium temulentum [species] {VERN=eng:Darnel,nld:Dolik,fra:Ivraie enivrante,deu:Taumellolch}
+        Lolium x elongatum [species]
+          =× Festulolium loliaceum [species] {VERN=fra:Fétuque des prés x Ray-grass commun,eng:Hybrid Fescue,nld:Trosraaigras,deu:Wiesenschwingel x Englisches Raigras}
+          =× Festulolium braunii [species] {VERN=nld:Beemdlangbloem x Italiaans raaigras,fra:Fétuque des prés x Ray-grass d'Italie,eng:Meadow Fescue x Italian Rye-grass,deu:Wiesenschwingel x Italienisches Raigras}
         Lolium × hybridum [species] {VERN=nld:Italiaans x Engels raaigras}
       Melica [genus] {VERN=nld:Parelgras,eng:Melick,deu:Perlgras,fra:Mélique}
         Melica ciliata [species] {VERN=nld:Wimperparelgras}
