@@ -3139,7 +3139,6 @@ Plantae [kingdom]
         Geum rivale [species] {VERN=deu:Bach-Nelkenwurz,fra:Benoîte des ruisseaux,nld:Knikkend nagelkruid,eng:Water Avens}
         Geum urbanum [species] {VERN=fra:Benoîte commune,nld:Geel nagelkruid,deu:Gewöhnliche Nelkenwurz,eng:Wood Avens}
         Geum × intermedium [species] {VERN=fra:Benoîte commune x Benoîte des ruisseaux,nld:Geel x Knikkend nagelkruid}
-      Maloidea [genus] {VERN=nld:Kweepeer/Appel/Peer}
       Malus [genus] {VERN=deu:Apfelbaum,nld:Appel,eng:Apple,fra:Pommier}
         Malus domestica [species] {VERN=nld:Appel}
         Malus pumila [species] {VERN=nld:Krabappel}
