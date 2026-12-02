@@ -391,13 +391,9 @@ Plantae [kingdom]
         Bellis perennis [species] {VERN=eng:Daisy,deu:Gänseblümchen,nld:Madeliefje,fra:Pâquerette}
       Bidens [genus] {VERN=fra:Bident,eng:Bur-marigold,nld:Tandzaad,deu:Zweizahn}
         Bidens cernua [species] {VERN=fra:Bident penché,nld:Knikkend tandzaad,deu:Nickender Zweizahn,eng:Nodding Bur-marigold}
-          =Bidens cernuus [species]
         Bidens connata [species] {VERN=fra:Bident à feuilles connées,nld:Smal tandzaad,eng:Swamp Beggar-ticks,deu:Täuschender Zweizahn}
-          =Bidens connatus [species]
         Bidens frondosa [species] {VERN=eng:Beggarticks,fra:Bident à fruites noires,deu:Dichtbelaubter Zweizahn,nld:Zwart tandzaad}
-          =Bidens frondosus [species]
         Bidens tripartita [species] {VERN=fra:Bident tripartiti,deu:Dreiteiliger Zweizahn,eng:Trifid Bur-marigold,nld:Veerdelig tandzaad}
-          =Bidens tripartitus [species]
       Calendula [genus] {VERN=nld:Goudsbloem,eng:Marigold,deu:Ringelblume,fra:Souci}
         Calendula arvensis L. [species] {VERN=deu:Acker-Ringelblume,nld:Akkergoudsbloem,eng:Field Marigold,fra:Souci des champs}
         Calendula officinalis [species] {VERN=deu:Garten-Ringelblume,nld:Goudsbloem,eng:Pot Marigold,fra:Souci officinal}
