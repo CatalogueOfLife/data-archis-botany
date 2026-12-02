@@ -129,6 +129,30 @@ Plantae [kingdom]
       Suaeda [genus] {VERN=nld:Klein schorrenkruid,eng:Seablite,deu:Sode,fra:Suéda}
         Suaeda maritima [species] {VERN=eng:Annual-seablite,nld:Klein schorrenkruid,deu:Strand-Sode,fra:Suéda maritime}
     Amaryllidaceae [family] {VERN=nld:Amaryllisfamilie}
+      Allium [genus] {VERN=fra:Ail,deu:Lauch,nld:Look,eng:Onion}
+        Allium carinatum [species] {VERN=fra:Ail caréné,nld:Berglook,deu:Gekielter Lauch,eng:Keeled Garlic}
+        Allium cepa [species] {VERN=fra:Oignon,eng:Onion,nld:Ui,deu:Zwiebel}
+        Allium oleraceum [species] {VERN=fra:Ail des champs,eng:Field Garlic,deu:Gemüse-Lauch,nld:Moeslook}
+        Allium paradoxum [species] {VERN=fra:Ail paradoxal,nld:Armbloemig look,eng:Few-flowered Leek,deu:Seltsamer Lauch}
+        Allium porrum [species] {VERN=deu:Lauch,eng:Leek,fra:Poireau,nld:Prei}
+        Allium sativum [species] {VERN=nld:Knoflook}
+        Allium schoenoprasum [species] {VERN=nld:Bieslook,eng:Chives,fra:Ciboulette,deu:Schnittlauch}
+        Allium scorodoprasum [species] {VERN=fra:Rocambole,eng:Sand Leek,deu:Schlangenlauch,nld:Slangelook}
+        Allium triquetrum [species] {VERN=fra:Ail à trois angles,deu:Dreiecklauch,nld:Driekantig look,eng:Three-cornered Leek}
+        Allium ursinum [species] {VERN=fra:Ail des ours,deu:Bärlauch,nld:Daslook,eng:Ramsons}
+        Allium vineale [species] {VERN=fra:Ail des vignes,nld:Kraailook,deu:Weinberglauch,eng:Wild Onion}
+        Allium zebdanense [species] {VERN=nld:Bochtig look,deu:Zebdani-Lauch}
+      Leucojum [genus] {VERN=deu:Knotenblume,nld:Narcisklokje,fra:Nivéole,eng:Snowflake}
+        Leucojum aestivum [species] {VERN=fra:Nivéole d'été,deu:Spätblühende Knotenblume,eng:Summer Snowflake,nld:Zomerklokje}
+        Leucojum vernum [species] {VERN=nld:Lenteklokje,deu:Märzenglöckchen,fra:Nivéole printanière,eng:Spring Snowflake}
+      Narcissus [genus] {VERN=nld:Narcis,eng:Daffodil,deu:Narzisse,fra:Narcisse}
+        Narcissus jonquilla [species] {VERN=nld:Jonquille,eng:Jonquil,deu:Osterglockenartige Narzisse,fra:Narcisse}
+        Narcissus poeticus [species] {VERN=nld:Witte narcis,eng:Pheasant's-eye Daffodil,deu:Gartennarzisse,fra:Narcisse des poètes}
+        Narcissus pseudonarcissus [species] {VERN=nld:Wilde narcis,eng:Wild Daffodil,deu:Osterglocke,fra:Jonquille}
+          Narcissus pseudonarcissus subsp. major [subspecies] {VERN=nld:Trompetnarcis}
+          Narcissus pseudonarcissus subsp. pseudonarcissus [subspecies] {VERN=nld:Wilde narcis s.s.}
+        Narcissus × incomparabilis [species] {VERN=nld:Witte x Wilde narcis}
+        Narcissus × medioluteus [species] {VERN=nld:Witte narcis x N. tazetta}
     Anacardiaceae [family] {VERN=nld:Pruikenboomfamilie}
       Rhus [genus] {VERN=fra:Sumac,eng:Sumach,deu:Sumach,nld:Sumak}
         Rhus radicans [species] {VERN=nld:Gifsumak,deu:Kletternder Giftsumak,eng:Poison-sumach,fra:Sumac vénéneux}
@@ -266,6 +290,7 @@ Plantae [kingdom]
       Ilex L.L. [genus] {VERN=eng:Holly,fra:Houx,nld:Hulst,deu:Stechpalme}
         Ilex aquifolium [species] {VERN=eng:Holly,fra:Houx,nld:Hulst,deu:Stechpalme}
     Araceae [family] {VERN=nld:Aronskelkfamilie}
+      =Lemnaceae [family] {VERN=nld:Eendenkroosfamilie}
       Acorus [genus] {VERN=fra:Acore,nld:Kalmoes,deu:Kalmus,eng:Sweet-flag}
         Acorus calamus [species] {VERN=fra:Acore,nld:Kalmoes,deu:Kalmus,eng:Sweet-flag}
       Arum [genus] {VERN=nld:Aronskelk,deu:Aronstab,fra:Gouet,eng:Lords-and-Ladies}
@@ -674,6 +699,7 @@ Plantae [kingdom]
         Epimedium alpinum [species] {VERN=eng:Barren-wort,nld:Epimedium,fra:Epimède,deu:Sockenblume}
       Mahonia [genus] {VERN=fra:Mahonia,nld:Mahonie,deu:Mahonie,eng:Oregon-grape}
     Betulaceae [family] {VERN=nld:Berkenfamilie}
+      =Corylaceae [family] {VERN=nld:Hazelaarfamilie}
       Alnus [genus] {VERN=eng:Alder,fra:Aulne,nld:Els,deu:Erle}
         Alnus cordata [species] {VERN=fra:Aulne à feuilles cordiformes,nld:Hartbladige els,deu:Herzblättrige Erle,eng:Italian Alder}
         Alnus glutinosa [species] {VERN=eng:Alder,fra:Aulne noir,deu:Schwarzerle,nld:Zwarte els}
@@ -964,6 +990,8 @@ Plantae [kingdom]
       Capparis [genus]
         Capparis spinosa [species] {VERN=nld:Kappertjes}
     Caprifoliaceae [family] {VERN=nld:Kamperfoeliefamilie}
+      =Dipsacaceae [family] {VERN=nld:Kaardenbolfamilie}
+      =Valerianaceae [family] {VERN=nld:Valeriaanfamilie}
       Centranthus [genus] {VERN=fra:Centranthe,eng:Red Valerian,nld:Spoorbloem,deu:Spornblume}
         Centranthus ruber [species] {VERN=fra:Centranthe rouge,eng:Red Valerian,deu:Rote Spornblume,nld:Spoorbloem}
       Dipsacus [genus] {VERN=fra:Cardère,nld:Kaardenbol,deu:Karde,eng:Teasel}
@@ -1146,7 +1174,6 @@ Plantae [kingdom]
       Ceratophyllum [genus] {VERN=fra:Cératophylle,nld:Hoornblad,deu:Hornblatt,eng:Hornwort}
         Ceratophyllum demersum [species] {VERN=fra:Cératophylle épineux,nld:Grof hoornblad,deu:Rauhes Hornblatt,eng:Rigid Hornwort}
         Ceratophyllum submersum [species] {VERN=fra:Cératophylle submergé,nld:Fijn hoornblad,deu:Glattes Hornblatt,eng:Soft Hornwort}
-    Chenopodiaceae [family] {VERN=eng:Fathen Family,nld:Ganzenvoetfamilie}
     Cistaceae [family] {VERN=nld:Zonnenroosjesfamilie}
       Cistus [genus] {VERN=nld:Zonnenroosje}
         Cistus albidus [species] {VERN=nld:Rotsroos}
@@ -1187,7 +1214,6 @@ Plantae [kingdom]
         Cornus sericea [species] {VERN=nld:Canadese kornoelje,eng:Red-osier Dogwood}
           =Cornus alba [species]
         Cornus suecica [species] {VERN=fra:Cornouiller de la Suède,eng:Dwarf Cornel,deu:Schwedischer Hartriegel,nld:Zweedse kornoelje}
-    Corylaceae [family] {VERN=nld:Hazelaarfamilie}
     Crassulaceae [family] {VERN=nld:Crassulafamilie}
       Crassula [genus] {VERN=nld:Crassula,fra:Crassule,deu:Dickblatt,eng:Mossy Stonecrop}
         Crassula tillaea [species] {VERN=deu:Moos-Dickblatt,nld:Mosbloempje,eng:Mossy Stonecrop,fra:Mousse fleuri}
@@ -1403,8 +1429,8 @@ Plantae [kingdom]
       =Hypolepidaceae [family]
       Pteridium Scop. [genus] {VERN=nld:Adelaarsvaren,deu:Adlerfarn,eng:Bracken,fra:Fougère-aigle}
         Pteridium aquilinum [species] {VERN=nld:Adelaarsvaren,deu:Adlerfarn,eng:Bracken,fra:Fougère-aigle}
-    Dipsacaceae [family] {VERN=nld:Kaardenbolfamilie}
     Droseraceae [family] {VERN=nld:Zonnedauwfamilie}
+      Aldrovanda [genus] {VERN=nld:Vliegenval}
       Drosera [genus] {VERN=fra:Rossolis,deu:Sonnentau,eng:Sundew,nld:Zonnedauw}
         Drosera anglica [species] {VERN=deu:Langblättriger Sonnentau,nld:Lange zonnedauw}
         Drosera intermedia [species] {VERN=nld:Kleine zonnedauw,deu:Mittlerer Sonnentau,eng:Oblong-leaved Sundew,fra:Rossolis intermédiaire}
@@ -1456,7 +1482,7 @@ Plantae [kingdom]
         Equisetum × trachyodon [species] {VERN=nld:Ruwe paardenstaart}
     Ericaceae [family] {VERN=nld:Dopheifamilie}
       =Empetraceae [family] {VERN=nld:Kraaiheifamilie}
-      Aldrovanda [genus] {VERN=nld:Vliegenval}
+      =Pyrolaceae [family] {VERN=nld:Wintergroenfamilie}
       Andromeda [genus] {VERN=fra:Andromède,eng:Bog-rosemary,nld:Lavendelhei,deu:Rosmarinheide}
         Andromeda polifolia [species] {VERN=fra:Andromède,eng:Bog-rosemary,nld:Lavendelhei,deu:Rosmarinheide}
       Arctostaphylos [genus] {VERN=eng:Bearberry,nld:Beredruif,fra:Busserole,deu:Bärentraube}
@@ -1754,6 +1780,7 @@ Plantae [kingdom]
         Philadelphus microphyllus [species] {VERN=nld:Kleine jasmijn,deu:Kleinblättriger Pfeifenstrauch}
         Philadelphus pubescens [species] {VERN=nld:Zachte jasmijn,eng:Gray Mock-Orange,deu:Weichhaariger Pfeifenstrauch}
     Hydrocharitaceae [family] {VERN=nld:Kikkerbeetfamilie}
+      =Najadaceae [family] {VERN=nld:Nimfkruidfamilie}
       Egeria [genus] {VERN=deu:Dichtblättrige Wasserpest,nld:Egeria,eng:Greater Pondweed,fra:Élodée majeure}
         Egeria densa [species] {VERN=deu:Dichtblättrige Wasserpest,nld:Egeria,eng:Greater Pondweed,fra:Élodée majeure}
       Elodea Michx. [genus] {VERN=eng:Canadian Pondweed,fra:Elodée,deu:Wasserpest,nld:Waterpest}
@@ -1983,7 +2010,6 @@ Plantae [kingdom]
         Cinnamomum zeylanicum [species] {VERN=nld:Kaneel}
       Laurus [genus]
         Laurus nobilis [species] {VERN=nld:Laurier}
-    Lemnaceae [family] {VERN=nld:Eendenkroosfamilie}
     Lentibulariaceae [family] {VERN=nld:Blaasjeskruidfamilie}
       Pinguicula [genus] {VERN=nld:Vetblad,eng:Butterwort,deu:Fettkraut,fra:Grassette}
         Pinguicula vulgaris [species] {VERN=nld:Vetblad,deu:Gemeines Fettblatt}
@@ -1994,19 +2020,6 @@ Plantae [kingdom]
         Utricularia ochroleuca [species] {VERN=deu:Blassgelber Wasserschlauch,nld:Bleekgeel blaasjeskruid,eng:Pale Bladderwort,fra:Utriculaire jaunâtre}
         Utricularia vulgaris [species] {VERN=deu:Gemeiner Wasserschlauch,nld:Groot blaasjeskruid}
     Liliaceae [family] {VERN=nld:Leliefamilie}
-      Allium [genus] {VERN=fra:Ail,deu:Lauch,nld:Look,eng:Onion}
-        Allium carinatum [species] {VERN=fra:Ail caréné,nld:Berglook,deu:Gekielter Lauch,eng:Keeled Garlic}
-        Allium cepa [species] {VERN=fra:Oignon,eng:Onion,nld:Ui,deu:Zwiebel}
-        Allium oleraceum [species] {VERN=fra:Ail des champs,eng:Field Garlic,deu:Gemüse-Lauch,nld:Moeslook}
-        Allium paradoxum [species] {VERN=fra:Ail paradoxal,nld:Armbloemig look,eng:Few-flowered Leek,deu:Seltsamer Lauch}
-        Allium porrum [species] {VERN=deu:Lauch,eng:Leek,fra:Poireau,nld:Prei}
-        Allium sativum [species] {VERN=nld:Knoflook}
-        Allium schoenoprasum [species] {VERN=nld:Bieslook,eng:Chives,fra:Ciboulette,deu:Schnittlauch}
-        Allium scorodoprasum [species] {VERN=fra:Rocambole,eng:Sand Leek,deu:Schlangenlauch,nld:Slangelook}
-        Allium triquetrum [species] {VERN=fra:Ail à trois angles,deu:Dreiecklauch,nld:Driekantig look,eng:Three-cornered Leek}
-        Allium ursinum [species] {VERN=fra:Ail des ours,deu:Bärlauch,nld:Daslook,eng:Ramsons}
-        Allium vineale [species] {VERN=fra:Ail des vignes,nld:Kraailook,deu:Weinberglauch,eng:Wild Onion}
-        Allium zebdanense [species] {VERN=nld:Bochtig look,deu:Zebdani-Lauch}
       Anthericum [genus] {VERN=nld:Graslelie,deu:Graslilie,fra:Phalangère,eng:St. Bernards Lily}
         Anthericum liliago [species] {VERN=deu:Astlose Graslilie,nld:Grote graslelie,fra:Phalangère à fleurs de lis,eng:St. Bernards Lily}
       Asparagus [genus] {VERN=eng:Asparagus,nld:Asperge,fra:Asperge,deu:Spargel}
@@ -2040,9 +2053,6 @@ Plantae [kingdom]
       Hosta [genus] {VERN=eng:Hosta,nld:Hosta,deu:Hosta,fra:Hosta}
       Hyacinthus [genus] {VERN=nld:Hyacint,eng:Hyacinth,deu:Hyazinthe,fra:Jacinthe}
         Hyacinthus orientalis [species] {VERN=eng:Dutch Hyacinth,deu:Garten-Hyazinthe,nld:Hyacint,fra:Jacinthe}
-      Leucojum [genus] {VERN=deu:Knotenblume,nld:Narcisklokje,fra:Nivéole,eng:Snowflake}
-        Leucojum aestivum [species] {VERN=fra:Nivéole d'été,deu:Spätblühende Knotenblume,eng:Summer Snowflake,nld:Zomerklokje}
-        Leucojum vernum [species] {VERN=nld:Lenteklokje,deu:Märzenglöckchen,fra:Nivéole printanière,eng:Spring Snowflake}
       Lilium [genus] {VERN=nld:Lelie,deu:Lilie,eng:Lily,fra:Lis}
         Lilium bulbiferum [species] {VERN=nld:Roggelelie}
           Lilium bulbiferum subsp. bulbiferum [subspecies] {VERN=nld:Oranjelelie}
@@ -2056,14 +2066,6 @@ Plantae [kingdom]
           =Muscari armeniacum botryoides [infraspecific_name]
         Muscari botryoides [species] {VERN=nld:Blauwe druifjes,eng:Small Grape Hyacinth,deu:Hellblaue Bisamhyazinthe,fra:Muscari faux-botryde}
         Muscari comosum [species] {VERN=nld:Kuifhyacint,eng:Tassel Hyacinth,deu:Schopf-Bisamhyazinthe,fra:Muscari à toupet}
-      Narcissus [genus] {VERN=nld:Narcis,eng:Daffodil,deu:Narzisse,fra:Narcisse}
-        Narcissus jonquilla [species] {VERN=nld:Jonquille,eng:Jonquil,deu:Osterglockenartige Narzisse,fra:Narcisse}
-        Narcissus poeticus [species] {VERN=nld:Witte narcis,eng:Pheasant's-eye Daffodil,deu:Gartennarzisse,fra:Narcisse des poètes}
-        Narcissus pseudonarcissus [species] {VERN=nld:Wilde narcis,eng:Wild Daffodil,deu:Osterglocke,fra:Jonquille}
-          Narcissus pseudonarcissus subsp. major [subspecies] {VERN=nld:Trompetnarcis}
-          Narcissus pseudonarcissus subsp. pseudonarcissus [subspecies] {VERN=nld:Wilde narcis s.s.}
-        Narcissus × incomparabilis [species] {VERN=nld:Witte x Wilde narcis}
-        Narcissus × medioluteus [species] {VERN=nld:Witte narcis x N. tazetta}
       Narthecium [genus] {VERN=nld:Beenbreek,eng:Bog Asphodel,deu:Beinbrech,fra:Narthécie}
         Narthecium ossifragum [species] {VERN=nld:Beenbreek,eng:Bog Asphodel,deu:Beinbrech,fra:Narthécie des marais}
       Ornithogalum [genus] {VERN=nld:Vogelmelk,eng:Star-of-Bethlehem,deu:Milchstern,fra:Ornithogale}
@@ -2118,6 +2120,7 @@ Plantae [kingdom]
         Lycopodium tristachyum [species] {VERN=nld:Kleine wolfsklauw,deu:Zypressen-Flachbärlapp}
           =Diphasiastrum tristachyum [species]
     Lythraceae [family] {VERN=nld:Kattenstaartfamilie}
+      =Trapaceae [family] {VERN=nld:Waternootfamilie}
       Decodon [genus] {VERN=nld:Amerikaanse kattenstaart}
       Lythrum [genus] {VERN=nld:Kattenstaart,eng:Purple Loosestrife,fra:Salicaire,deu:Weiderich}
         Lythrum hyssopifolia [species] {VERN=eng:Grass Poly,nld:Kleine kattenstaart,fra:Salicaire à feuilles d'hyssope,deu:Ysopblättriger Weiderich}
@@ -2133,6 +2136,7 @@ Plantae [kingdom]
       Magnolia [genus] {VERN=eng:Magnolia,nld:Magnolia,fra:Magnolia,deu:Magnolie}
         Magnolia × soulangeana [species] {VERN=nld:Gewone magnolia}
     Malvaceae [family] {VERN=nld:Kaasjeskruidfamilie}
+      =Tiliaceae [family] {VERN=nld:Lindefamilie}
       Abutilon [genus] {VERN=nld:Abutilon,fra:Abutilon,eng:China Jute,deu:Samtpappel}
         Abutilon theophrasti [species] {VERN=fra:Abutilon d'Avicenne,eng:China Jute,deu:Chinesischer Hanf,nld:Fluweelblad}
       Alcea [genus]
@@ -2191,7 +2195,6 @@ Plantae [kingdom]
       Syzygium [genus]
         Syzygium aromaticum [species] {VERN=nld:Kruidnagel}
           =Eugenia caryophyllea [species]
-    Najadaceae [family] {VERN=nld:Nimfkruidfamilie}
     Nymphaeaceae [family] {VERN=nld:Waterleliefamilie}
       Nonea [genus]
         Nonea lutea (Desr.) DC. [species] {VERN=nld:Geel monnikskruid}
@@ -2978,7 +2981,6 @@ Plantae [kingdom]
         Adiantum raddianum C.Presl [species] {VERN=nld:Fijn venushaar}
       Pteris L. [genus]
         Pteris cretica [species] {VERN=nld:Lintvaren}
-    Pyrolaceae [family] {VERN=nld:Wintergroenfamilie}
     Ranunculaceae [family] {VERN=nld:Boterbloemfamilie}
       Aconitum [genus] {VERN=fra:Aconit,deu:Eisenhut,eng:Monk's-hood,nld:Monnikskap}
         Aconitum napellus [species] {VERN=nld:Blauwe monnikskap}
@@ -3344,8 +3346,6 @@ Plantae [kingdom]
       Thesium [genus] {VERN=eng:Bastard Toadflax,deu:Bergflachs,nld:Bergvlas,fra:Thésion}
         Thesium humifusum [species] {VERN=eng:Bastard Toadflax,nld:Liggend bergvlas,deu:Niederliegender Bergflachs,fra:Thésion couché}
         Thesium pyrenaicum [species] {VERN=eng:Meadow Bastard Toadflax,deu:Pyrenäen-Bergflachs,fra:Thésion des prés,nld:Weidebergvlas}
-      Viscum [genus] {VERN=fra:Gui,nld:Maretak,deu:Mistel,eng:Mistletoe}
-        Viscum album [species] {VERN=fra:Gui,nld:Maretak,deu:Mistel,eng:Mistletoe}
     Sapindaceae [family] {VERN=nld:Esdoornfamilie}
       =Aceraceae [family]
       Acer [genus] {VERN=deu:Ahorn,fra:Erable,nld:Esdoorn,eng:Maple}
@@ -3555,8 +3555,6 @@ Plantae [kingdom]
       Daphne [genus] {VERN=fra:Daphné,eng:Mezereon,nld:Peperboompje,deu:Seidelbast}
         Daphne laureola [species] {VERN=nld:Zwart peperboompje}
         Daphne mezereum [species] {VERN=fra:Bois-gentil,deu:Gemeiner Seidelbast,eng:Mezereon,nld:Rood peperboompje}
-    Tiliaceae [family] {VERN=nld:Lindefamilie}
-    Trapaceae [family] {VERN=nld:Waternootfamilie}
     Typhaceae [family] {VERN=nld:Lisdoddefamilie}
       Typha [genus] {VERN=eng:Bulrush,nld:Lisdodde,fra:Massette,deu:Rohrkolben}
         Typha angustifolia [species] {VERN=nld:Kleine lisdodde,eng:Lesser Bulrush,fra:Massette à feuilles étroites,deu:Schmalblättriger Rohrkolben}
@@ -3577,7 +3575,6 @@ Plantae [kingdom]
         Urtica dioica [species] {VERN=fra:Grande ortie,deu:Grosse Brennessel,nld:Grote brandnetel,eng:Stinging Nettle}
         Urtica pilulifera [species] {VERN=nld:Gave brandnetel}
         Urtica urens [species] {VERN=eng:Annual Nettle,deu:Kleine Brennessel,nld:Kleine brandnetel,fra:Petite ortie}
-    Valerianaceae [family] {VERN=nld:Valeriaanfamilie}
     Verbenaceae [family] {VERN=nld:IJzerhardfamilie}
       Verbena [genus] {VERN=deu:Eisenkraut,nld:Verbena,eng:Vervain,fra:Verveine}
         Verbena bonariensis L. [species] {VERN=nld:Stijf ijzerhard}
@@ -3613,6 +3610,8 @@ Plantae [kingdom]
         Viola tricolor [species] {VERN=nld:Driekleurig viooltje,deu:Echtes Veilchen,fra:Pensée sauvage,eng:Wild Pansy}
           Viola tricolor cv. hortensis [cultivar] {CODE=CULTIVARS VERN=eng:Garden Pansy,nld:Tuinviooltje}
     Viscaceae [family] {VERN=nld:Maretakfamilie}
+      Viscum [genus] {VERN=fra:Gui,nld:Maretak,deu:Mistel,eng:Mistletoe}
+        Viscum album [species] {VERN=fra:Gui,nld:Maretak,deu:Mistel,eng:Mistletoe}
     Vitaceae [family] {VERN=nld:Wijnstokfamilie}
       Parthenocissus [genus] {VERN=nld:Wilde wingerd,eng:Virginia Creeper,deu:Jungfernrebe,fra:Vigne verge}
         Parthenocissus inserta [species] {VERN=nld:Valse wingerd,eng:False Virginia Creeper,deu:Jungfernrebe,fra:Vigne verge commune}
