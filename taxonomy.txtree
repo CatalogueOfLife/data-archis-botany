@@ -2390,7 +2390,7 @@ Plantae [kingdom]
       Pseudofumaria [genus] {VERN=nld:Muurhelmbloem,eng:Yellow-white Corydalis,deu:Blassgelber Lerchensporn,fra:Corydale jaunâtre}
         Pseudofumaria alba [species] {VERN=nld:Geelwitte helmbloem,eng:Yellow Corydalis,deu:Gelber Lerchensporn,fra:Corydale jaune}
         Pseudofumaria lutea [species] {VERN=nld:Gele helmbloem,eng:Small-white Orchis,deu:Weisszüngel,fra:Orchis blanchâtre}
-    Pauwloniaceae [family]
+    Paulowniaceae [family]
       Paulownia [genus]
         Paulownia tomentosa [species] {VERN=nld:Anna Paulownaboom}
     Pedaliaceae [family] {VERN=nld:Sesamfamilie}
