@@ -2675,9 +2675,9 @@ Plantae [kingdom]
           Hordeum vulgare subsp. vulgare [subspecies] {VERN=nld:Meerrijige gerst}
           Hordeum vulgare var. nudum [variety] {VERN=nld:Naakte gerst}
           Hordeum vulgare var. vulgare [variety] {VERN=nld:Bedekte gerst}
-          Hordeum vulgare var. vulgare f. distichum [subspecies] {VERN=nld:Tweerijige bedekte gerst}
-          Hordeum vulgare var. vulgare f. hexastichum [infraspecific_name] {VERN=deu:Sechszeilige Spelzgerste,nld:Zesrijige bedekte gerst,eng:six-row hulled barley}
-          Hordeum vulgare var. vulgare f. tetrastichum [infraspecific_name] {VERN=nld:Vierrijige bedekte gerst,deu:Vierzeilige Spelzgerste,eng:four-row hulled barley}
+          Hordeum vulgare var. vulgare f. distichum [unranked] {NT=other, VERN=nld:Tweerijige bedekte gerst}
+          Hordeum vulgare var. vulgare f. hexastichum [unranked] {NT=other, VERN=deu:Sechszeilige Spelzgerste,nld:Zesrijige bedekte gerst,eng:six-row hulled barley}
+          Hordeum vulgare var. vulgare f. tetrastichum [unranked] {NT=other, VERN=nld:Vierrijige bedekte gerst,deu:Vierzeilige Spelzgerste,eng:four-row hulled barley}
       Koeleria [genus] {VERN=eng:Crested Hair-grass,nld:Fakkelgras,fra:Koelérie,deu:Schillergras}
         Koeleria macrantha [species] {VERN=eng:Crested Hair-grass,fra:Koelérie grêle,nld:Smal fakkelgras,deu:Zierliches Schillergras}
         Koeleria pyramidata [species] {VERN=nld:Breed fakkelgras,deu:Gemeine Kammschmiele,fra:Koelérie pyramidale,eng:Pyramidal Hair-grass}
@@ -3180,22 +3180,22 @@ Plantae [kingdom]
         Prunus domestica [species] {VERN=nld:Pruim,eng:Plum,deu:Zwetschgenbaum,fra:Prunier Prunier crèque}
           Prunus domestica subsp. domestica [subspecies] {VERN=nld:Pruim s.s.,eng:Plum,fra:Prunier}
             Prunus domestica subsp. domestica var. italica [variety] {VERN=nld:Reine Claudepruim}
-            Prunus domestica subsp. domestica (Gro-10) [infraspecific_name] {NT=other, VERN=nld:Varkenspruim}
-            Prunus domestica subsp. domestica (Gro-7) [infraspecific_name] {NT=other, VERN=nld:Pruim kwets}
-            Prunus domestica subsp. domestica (Gro-8) [infraspecific_name] {NT=other, VERN=nld:Pruim spilling}
-            Prunus domestica subsp. domestica (Gro-9) [infraspecific_name] {NT=other, VERN=nld:Pruim van Damast}
+            Prunus domestica subsp. domestica (Gro-10) [unranked] {NT=other, VERN=nld:Varkenspruim}
+            Prunus domestica subsp. domestica (Gro-7) [unranked] {NT=other, VERN=nld:Pruim kwets}
+            Prunus domestica subsp. domestica (Gro-8) [unranked] {NT=other, VERN=nld:Pruim spilling}
+            Prunus domestica subsp. domestica (Gro-9) [unranked] {NT=other, VERN=nld:Pruim van Damast}
           Prunus domestica subsp. insititia [subspecies] {VERN=nld:Kroosjes,eng:Bullace,fra:Prunier crèque}
-            Prunus domestica subsp. insititia (Gro-1) [infraspecific_name] {NT=other, VERN=nld:Bonte kroospruim}
-            Prunus domestica subsp. insititia (Gro-11) [infraspecific_name] {NT=other, VERN=nld:Gewoon boerenblauwtje}
-            Prunus domestica subsp. insititia (Gro-12) [infraspecific_name] {NT=other, VERN=nld:Kroosjes Gro-12}
-            Prunus domestica subsp. insititia (Gro-13) [infraspecific_name] {NT=other, VERN=nld:Pruim smal boerenblauwtje}
-            Prunus domestica subsp. insititia (Gro-2) [infraspecific_name] {NT=other, VERN=nld:Bonne de Bry}
-            Prunus domestica subsp. insititia (Gro-3) [infraspecific_name] {NT=other, VERN=nld:Kroosjespruim St. Julien}
-            Prunus domestica subsp. insititia (Gro-4) [infraspecific_name] {NT=other, VERN=nld:Kroosjespruim "Dordogne"}
-            Prunus domestica subsp. insititia (Gro-5) [infraspecific_name] {NT=other, VERN=nld:Kroosjespruim boerewitte}
-            Prunus domestica subsp. insititia (Gro-5a) [infraspecific_name] {NT=other, VERN=nld:Pruim / enkele boerewitte}
-            Prunus domestica subsp. insititia (Gro-5b) [infraspecific_name] {NT=other, VERN=nld:Pruim / dubbele boerewitte}
-            Prunus domestica subsp. insititia (Gro-6) [infraspecific_name] {NT=other, VERN=nld:Kroosjespruim Blijham}
+            Prunus domestica subsp. insititia (Gro-1) [unranked] {NT=other, VERN=nld:Bonte kroospruim}
+            Prunus domestica subsp. insititia (Gro-11) [unranked] {NT=other, VERN=nld:Gewoon boerenblauwtje}
+            Prunus domestica subsp. insititia (Gro-12) [unranked] {NT=other, VERN=nld:Kroosjes Gro-12}
+            Prunus domestica subsp. insititia (Gro-13) [unranked] {NT=other, VERN=nld:Pruim smal boerenblauwtje}
+            Prunus domestica subsp. insititia (Gro-2) [unranked] {NT=other, VERN=nld:Bonne de Bry}
+            Prunus domestica subsp. insititia (Gro-3) [unranked] {NT=other, VERN=nld:Kroosjespruim St. Julien}
+            Prunus domestica subsp. insititia (Gro-4) [unranked] {NT=other, VERN=nld:Kroosjespruim "Dordogne"}
+            Prunus domestica subsp. insititia (Gro-5) [unranked] {NT=other, VERN=nld:Kroosjespruim boerewitte}
+            Prunus domestica subsp. insititia (Gro-5a) [unranked] {NT=other, VERN=nld:Pruim / enkele boerewitte}
+            Prunus domestica subsp. insititia (Gro-5b) [unranked] {NT=other, VERN=nld:Pruim / dubbele boerewitte}
+            Prunus domestica subsp. insititia (Gro-6) [unranked] {NT=other, VERN=nld:Kroosjespruim Blijham}
           Prunus domestica cv. pershore [cultivar] {CODE=CULTIVARS VERN=nld:Pershore pruim}
           Prunus domestica cv. tonneboer [cultivar] {CODE=CULTIVARS VERN=nld:Tonneboer pruim}
           Prunus domestica subsp. intermedia [subspecies]
